@@ -23,12 +23,11 @@ from django.db import models, router, transaction
 from django.db.models import Q, manager
 from django.db.models.constants import LOOKUP_SEP
 from django.db.models.fields.related import ForeignKey
-from django.db.models.query import QuerySet, ModelIterable
+from django.db.models.query import QuerySet
 from django.db.models.sql.datastructures import Join
 from django.db.models.sql.query import Query
 from django.db.models.sql.where import AND, WhereNode
 
-from versions.exceptions import DeletionOfNonCurrentVersionError
 from versions.settings import get_versioned_delete_collector_class, \
     settings as versions_settings
 from versions.util import get_utc_now

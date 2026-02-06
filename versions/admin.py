@@ -1,11 +1,8 @@
-from datetime import datetime
-
 from django import forms
 from django.urls import re_path
 from django.contrib import admin, messages
 from django.contrib.admin.checks import ModelAdminChecks
 from django.contrib.admin.options import get_content_type_for_model
-from django.templatetags.static import static
 from django.contrib.admin.utils import unquote
 from django.contrib.admin.widgets import AdminSplitDateTime
 from django.core.exceptions import PermissionDenied

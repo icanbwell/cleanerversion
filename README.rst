@@ -48,25 +48,9 @@ Prerequisites
 
 This code was tested with the following technical components
 
-* Python 2.7 & 3.6
-* Django 1.11 & 2.0
-* PostgreSQL 9.3.4 & SQLite3
-
-Older Django versions
-=====================
-CleanerVersion was originally written for Django 1.6 and has now been ported up to Django 1.11.
-
-CleanerVersion 2.x releases are compatible with Django 1.11 and 2.0. It may
-also work with Django 1.9 and 1.10, but note that these versions are not
-officially supported and test cases have been removed.
-
-Old packages compatible with older Django releases:
-
-* Django 1.6 and 1.7: https://pypi.python.org/pypi/CleanerVersion/1.5.4
-
-* Django 1.8: https://pypi.python.org/pypi/CleanerVersion/1.6.2
-
-* Django 1.9 & 1.10: https://pypi.python.org/pypi/CleanerVersion/2.0.0
+* Python 3.13
+* Django 5.2
+* mysql 8.0
 
 Documentation
 =============
