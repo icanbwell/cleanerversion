@@ -1,5 +1,3 @@
-from collections import namedtuple
-
 from django import VERSION
 from django.core.exceptions import SuspiciousOperation, FieldDoesNotExist
 from django.db import router, transaction
