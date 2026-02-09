@@ -201,7 +201,7 @@ class VersionedQuery(Query):
         :return: tuple
         """
         updated_kwargs = copy.deepcopy(kwargs)
-        updated_kwargs['used_aliases'] = kwargs['can_reuse']
+        updated_kwargs['used_aliases'] = kwargs.get('can_reuse', None)
         updated_kwargs.pop('can_reuse', None)
         if isinstance(filter_expr, Q):
             return self._add_q(
